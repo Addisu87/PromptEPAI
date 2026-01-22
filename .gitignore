@@ -1,0 +1,174 @@
+############################
+# OS / System files
+############################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+############################
+# IDEs & Editors
+############################
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+############################
+# Logs & Temp files
+############################
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+
+############################
+# Environment & Secrets
+############################
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+############################
+# Node.js / JavaScript / TypeScript
+############################
+node_modules/
+dist/
+build/
+.next/
+out/
+.turbo/
+coverage/
+.eslintcache
+*.tsbuildinfo
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+
+############################
+# Java / JVM
+############################
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+############################
+# Go
+############################
+bin/
+pkg/
+*.exe
+*.out
+*.test
+
+############################
+# Rust
+############################
+target/
+Cargo.lock
+
+############################
+# PHP
+############################
+vendor/
+composer.lock
+
+############################
+# Ruby
+############################
+.bundle/
+vendor/bundle
+*.gem
+Gemfile.lock
+
+############################
+# .NET / C#
+############################
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+
+############################
+# Databases
+############################
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+############################
+# Docker
+############################
+docker-compose.override.yml
+*.pid
+
+############################
+# Terraform
+############################
+.terraform/
+*.tfstate
+*.tfstate.*
+.crash.log
+
+############################
+# Test Artifacts
+############################
+coverage/
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/
+
+############################
+# Package Managers
+############################
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+############################
+# Misc
+############################
+.cache/
+tmp/
